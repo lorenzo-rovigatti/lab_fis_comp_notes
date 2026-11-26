@@ -19,7 +19,7 @@ dove $\gamma$ è il coefficiente di attrito. Questa equazione ha soluzione
 $$
 \label{eq:dissipazione_esatta}
 \begin{cases}
-x(t) = x(0) + \frac{v_0}{\tau_v}(1 - e^{-t / \tau_v})\\
+x(t) = x(0) + v_0 \tau_v(1 - e^{-t / \tau_v})\\
 v(t) = v_0e^{-t/\tau_v},
 \end{cases}
 $$
